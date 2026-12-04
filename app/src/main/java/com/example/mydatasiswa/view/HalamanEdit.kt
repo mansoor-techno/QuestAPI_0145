@@ -13,7 +13,7 @@ import androidx.compose.ui.res.stringResource
 import androidx.lifecycle.viewmodel.compose.viewModel
 import com.example.mydatasiswa.uicontroller.route.DestinasiEdit
 import com.example.mydatasiswa.viewmodel.EditViewModel
-import com.example.mydatasiswa.viewmodel.PenyediaViewModel
+import com.example.mydatasiswa.viewmodel.provider.PenyediaViewModel
 import kotlinx.coroutines.launch
 
 @OptIn(ExperimentalMaterial3Api::class)
