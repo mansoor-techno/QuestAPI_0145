@@ -12,6 +12,9 @@
     <string name="required_field">*Wajib diisi</string>
     <string name="detail_siswa">Detail Data Siswa</string>
     <string name="edit_siswa">Edit Data Siswa</string>
+    <string name="nama1">Nama Siswa</string>
+    <string name="alamat1">Alamat Siswa</string>
+    <string name="telpon1">Telpon Siswa</string>
     <string name="update">Update</string>
     <string name="delete">Hapus</string>
     <string name="attention">Perhatian!</string>
