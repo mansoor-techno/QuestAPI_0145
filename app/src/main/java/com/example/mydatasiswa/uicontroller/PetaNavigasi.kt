@@ -62,7 +62,7 @@ fun HostNavigasi(
             })
         ) {
             EditSiswaScreen(
-                navigateBack = { navController.popBackStack() },
+                navigateBack = { navController.navigate(DestinasiHome.route) },
                 onNavigateUp = { navController.navigateUp() }
             )
         }
