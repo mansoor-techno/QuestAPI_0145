@@ -4,19 +4,40 @@ Aplikasi Android Jetpack Compose untuk menampilkan, menambah, melihat detail,
 mengubah, dan menghapus data siswa melalui REST API PHP + MySQL menggunakan
 Retrofit dan Kotlinx Serialization.
 
+Pertemuan 12: tampil dan tambah data.
+Pertemuan 13: detail, update (PUT) dan delete (DELETE) data. Materi ada di folder `task2/`.
+
 ## Screenshots
 
-### Tampil & Tambah Data
+### 1. Tampil data (Read)
 
-| Home | Entry (kosong) | Entry (terisi) | Home setelah tambah data |
+| Home – daftar siswa |
+|:---:|
+| <img src="screenshots/01_home_list.png" width="220"/> |
+
+### 2. Tambah data (Create) – `POST insertTM.php`
+
+| Entry (kosong) | Entry (terisi) | Home setelah tambah |
+|:---:|:---:|:---:|
+| <img src="screenshots/02_entry_empty.png" width="220"/> | <img src="screenshots/03_entry_filled.png" width="220"/> | <img src="screenshots/04_home_after_add.png" width="220"/> |
+
+### 3. Detail data – `GET baca1Teman.php`
+
+| Detail siswa |
+|:---:|
+| <img src="screenshots/05_detail.png" width="220"/> |
+
+### 4. Ubah data (Update) – `PUT editTM.php`
+
+| Edit (data dimuat) | Edit (data diubah) | Home setelah update | Detail setelah update |
 |:---:|:---:|:---:|:---:|
-| <img src="screenshots/1_home.png" width="200"/> | <img src="screenshots/2_entry_empty.png" width="200"/> | <img src="screenshots/3_entry_filled.png" width="200"/> | <img src="screenshots/4_home_after_add.png" width="200"/> |
+| <img src="screenshots/06_edit_loaded.png" width="200"/> | <img src="screenshots/07_edit_changed.png" width="200"/> | <img src="screenshots/08_home_after_edit.png" width="200"/> | <img src="screenshots/09_detail_after_edit.png" width="200"/> |
 
-### Detail, Edit & Hapus Data
+### 5. Hapus data (Delete) – `DELETE deleteTM.php`
 
-| Detail | Edit | Konfirmasi hapus | Home setelah hapus |
-|:---:|:---:|:---:|:---:|
-| <img src="screenshots/5_detail.png" width="200"/> | <img src="screenshots/6_edit.png" width="200"/> | <img src="screenshots/7_hapus_konfirmasi.png" width="200"/> | <img src="screenshots/8_home_after_hapus.png" width="200"/> |
+| Konfirmasi hapus | Home setelah hapus |
+|:---:|:---:|
+| <img src="screenshots/10_delete_confirm.png" width="220"/> | <img src="screenshots/11_home_after_delete.png" width="220"/> |
 
 ## Struktur
 - `apiservice` – `ServiceApiSiswa`
