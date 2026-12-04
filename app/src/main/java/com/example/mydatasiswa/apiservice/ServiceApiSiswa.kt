@@ -14,7 +14,7 @@ interface ServiceApiSiswa {
     suspend fun postSiswa(@Body dataSiswa: DataSiswa):retrofit2
         .Response<Void>
 
-    @GET("bacaTemanDetail.php")
+    @GET("baca1Teman.php/{id}")
     suspend fun getSatuSiswa(@Query("id") id: Int): DataSiswa
 
     @POST("updateTM.php")
