@@ -41,11 +41,12 @@ Pertemuan 13: detail, update (PUT) dan delete (DELETE) data. Materi ada di folde
 
 ## Struktur
 - `apiservice` – `ServiceApiSiswa`
-- `modeldata` – `DataSiswa`
+- `modeldata` – `DataSiswa`, `UIStateSiswa`, `DetailSiswa` dan fungsi konversi (`toDataSiswa`, `toUiStateSiswa`, `toDetailSiswa`)
 - `repositori` – `RepositoryDataSiswa`, `ContainerApp`, `AplikasiDataSiswa`
 - `uicontroller` – route (`DestinasiHome`, `DestinasiEntry`, `DestinasiDetail`, `DestinasiEdit`) dan `PetaNavigasi`
 - `view` – `HalamanHome`, `HalamanEntry`, `HalamanDetail`, `HalamanEdit`, `SiswaTopAppBar`
-- `viewmodel` – `HomeViewModel`, `EntryViewModel`, `DetailViewModel`, `EditViewModel`, `PenyediaViewModel`
+- `viewmodel` – `HomeViewModel`, `EntryViewModel`, `DetailViewModel`, `EditViewModel`
+- `viewmodel/provider` – `PenyediaViewModel`
 
 ## Server
 
@@ -53,9 +54,9 @@ Pertemuan 13: detail, update (PUT) dan delete (DELETE) data. Materi ada di folde
 |---|---|---|
 | `bacaTeman.php` | GET | Ambil semua data siswa |
 | `insertTM.php` | POST | Tambah data siswa |
-| `bacaTemanDetail.php?id=` | GET | Ambil satu data siswa |
-| `updateTM.php?id=` | POST | Ubah data siswa |
-| `deleteTM.php?id=` | GET | Hapus data siswa |
+| `baca1teman.php?id=` | GET | Ambil satu data siswa |
+| `editTM.php?id=` | PUT | Ubah data siswa |
+| `deleteTM.php?id=` | DELETE | Hapus data siswa |
 
 Salin isi folder `server/` ke `htdocs/umyTI/` (XAMPP), lalu jalankan
 `server/teman.sql` untuk membuat database `TIUMY` dan tabel `teman`.
