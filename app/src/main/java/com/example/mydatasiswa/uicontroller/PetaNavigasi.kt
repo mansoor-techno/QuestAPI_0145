@@ -52,7 +52,7 @@ fun HostNavigasi(
                 navigateToEditItem = {
                     navController.navigate("${DestinasiEdit.route}/$it")
                 },
-                navigateBack = { navController.navigateUp() }
+                navigateBack = { navController.navigate(DestinasiHome.route) }
             )
         }
         composable(
