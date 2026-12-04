@@ -23,7 +23,7 @@
 			}
 
         	// Close the statement
-       		 $query->close();
+       		 mysqli_close($conn);
 		}else {
         		// Jika decoding JSON gagal, return 400 Bad Request error
         		header('HTTP/1.1 400 Bad Request');
